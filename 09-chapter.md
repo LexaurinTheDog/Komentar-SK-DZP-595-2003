@@ -116,6 +116,10 @@ Lehota na vykonanie ročného zúčtovania je 31. marec nasledujúceho roka, pri
 
 Odsek 9 zavádza sankčný mechanizmus voči zamestnávateľovi, ktorý napriek splneniu podmienok ročné zúčtovanie nevykoná – pokuta najmenej 15 eur za zamestnanca, s celkovým stropom 30 000 eur za zdaňovacie obdobie; rovnaký postup platí aj pri nevystavení či nedoručení potvrdenia o zdaniteľných príjmoch podľa § 39 ods. 5 a 6. Osobitné procesné vysporiadanie v odseku 11 chráni utajenie služobného pomeru príslušníkov Vojenského spravodajstva tým, že im umožňuje oddelené vykonanie ročného zúčtovania či podanie daňového priznania od príjmov z ich krycej alebo súbežnej civilnej činnosti, pričom súhrnné vyúčtovanie vykonáva samotné Vojenské spravodajstvo interným postupom.
 
+**Význam hlásenia pri zaradení pohľadávky do reštrukturalizácie.** V bodoch 20 a 21 kasačný súd vychádzal z výpočtu dane pri ročnom zúčtovaní a z podania hlásenia, v ktorom zamestnávateľ sám vykázal nedoplatok. Keďže povinnosť v posudzovanom prípade vznikla po začatí reštrukturalizačného konania, súd na pohľadávku nevztiahol zákaz započítania podľa § 114 ods. 1 písm. f) zákona č. 7/2005 Z. z.
+
+*NS SR, rozsudok zo dňa 28. 4. 2021, [8Sžfk/50/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=172732), ECLI:SK:NSSR:2021:1014200597.4.*
+
 ### § 39 — Povinnosti zamestnávateľa, ktorý je platiteľom dane
 
 > **§ 39**
